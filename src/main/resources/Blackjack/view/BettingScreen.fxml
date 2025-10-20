@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ButtonBar?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="1300.0" style="-fx-background-color: black;" stylesheets="@../../styles.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Blackjack.view.BettingScreenController">
+   <children>
+      <AnchorPane fx:id="player1BettingScreen" layoutX="13.0" layoutY="96.0" prefHeight="308.0" prefWidth="417.0">
+         <children>
+            <Label fx:id="moneyLabel1" prefHeight="70.0" prefWidth="417.0" text="PLAYER 1 MONEY: 5000" textFill="#c89b3c" AnchorPane.leftAnchor="25.0" AnchorPane.rightAnchor="0.0">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="28.0" />
+               </font>
+            </Label>
+            <Slider fx:id="betSlider1" layoutX="58.0" layoutY="110.0" majorTickUnit="50.0" max="500.0" minorTickCount="4" onDragDetected="#returnBets" onMouseClicked="#returnBets" prefHeight="50.0" prefWidth="306.0" showTickLabels="true" showTickMarks="true" />
+            <Label fx:id="betAmountLabel1" layoutX="105.0" layoutY="81.0" text="Your Bet:" textFill="#c89b3c">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="18.0" />
+               </font>
+            </Label>
+            <ButtonBar layoutX="115.0" layoutY="253.0" prefHeight="58.0" prefWidth="186.0">
+               <buttons>
+                  <Button fx:id="betButton" minWidth="65.0" mnemonicParsing="false" onAction="#betPlayer2" prefHeight="70.0" prefWidth="200.0" text="Confirm Bet">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="14.0" />
+                     </font>
+                  </Button>
+               </buttons>
+            </ButtonBar>
+            <ButtonBar layoutX="19.0" layoutY="178.0" prefHeight="58.0" prefWidth="353.0">
+               <buttons>
+                  <Button fx:id="minButton1" mnemonicParsing="false" onAction="#handleMinBetAction" prefHeight="70.0" prefWidth="200.0" text="Min ($10)">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="maxButton1" mnemonicParsing="false" onAction="#handleMaxBetAction" prefHeight="70.0" prefWidth="200.0" text="Max ($500)">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="14.0" />
+                     </font>
+                  </Button>
+               </buttons>
+            </ButtonBar>
+         </children>
+      </AnchorPane>
+      <Label layoutX="413.0" layoutY="14.0" text="PLACE YOUR BETS" textFill="#c89b3c">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="45.0" />
+         </font>
+      </Label>
+      <AnchorPane fx:id="player2BettingScreen" disable="true" layoutX="442.0" layoutY="96.0">
+         <children>
+            <Label fx:id="moneyLabel2" prefHeight="70.0" prefWidth="417.0" text="PLAYER 2 MONEY: 5000" textFill="#c89b3c" AnchorPane.leftAnchor="25.0">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="28.0" />
+               </font>
+            </Label>
+            <Slider fx:id="betSlider2" layoutX="58.0" layoutY="110.0" majorTickUnit="50.0" max="500.0" minorTickCount="4" onDragDetected="#returnBets" onMouseClicked="#returnBets" prefHeight="50.0" prefWidth="306.0" showTickLabels="true" showTickMarks="true" />
+            <Label fx:id="betAmountLabel2" layoutX="105.0" layoutY="81.0" text="Your Bet:" textFill="#c89b3c">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="18.0" />
+               </font>
+            </Label>
+            <ButtonBar layoutX="115.0" layoutY="253.0" prefHeight="58.0" prefWidth="186.0">
+               <buttons>
+                  <Button fx:id="betButton1" minWidth="65.0" mnemonicParsing="false" onAction="#betPlayer3" prefHeight="70.0" prefWidth="200.0" text="Confirm Bet">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="14.0" />
+                     </font>
+                  </Button>
+               </buttons>
+            </ButtonBar>
+            <ButtonBar layoutX="19.0" layoutY="178.0" prefHeight="58.0" prefWidth="353.0">
+               <buttons>
+                  <Button fx:id="minButton2" mnemonicParsing="false" onAction="#handleMinBetAction" prefHeight="70.0" prefWidth="200.0" text="Min ($10)">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="maxButton2" mnemonicParsing="false" onAction="#handleMaxBetAction" prefHeight="70.0" prefWidth="200.0" text="Max ($500)">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="14.0" />
+                     </font>
+                  </Button>
+               </buttons>
+            </ButtonBar>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="player3BettingScreen" disable="true" layoutX="874.0" layoutY="96.0">
+         <children>
+            <Label fx:id="moneyLabel3" prefHeight="70.0" prefWidth="417.0" text="PLAYER 3 MONEY: 5000" textFill="#c89b3c" AnchorPane.leftAnchor="25.0">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="28.0" />
+               </font>
+            </Label>
+            <Slider fx:id="betSlider3" layoutX="58.0" layoutY="110.0" majorTickUnit="50.0" max="500.0" minorTickCount="4" onDragDetected="#returnBets" onMouseClicked="#returnBets" prefHeight="50.0" prefWidth="306.0" showTickLabels="true" showTickMarks="true" />
+            <Label fx:id="betAmountLabel3" layoutX="105.0" layoutY="81.0" text="Your Bet:" textFill="#c89b3c">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="18.0" />
+               </font>
+            </Label>
+            <ButtonBar layoutX="115.0" layoutY="254.0" prefHeight="58.0" prefWidth="186.0">
+               <buttons>
+                  <Button fx:id="betButton2" minWidth="65.0" mnemonicParsing="false" onAction="#handleBet" prefHeight="70.0" prefWidth="200.0" text="Confirm Bet">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="14.0" />
+                     </font>
+                  </Button>
+               </buttons>
+            </ButtonBar>
+            <ButtonBar layoutX="19.0" layoutY="180.0" prefHeight="58.0" prefWidth="353.0">
+               <buttons>
+                  <Button fx:id="minButton3" mnemonicParsing="false" onAction="#handleMinBetAction" prefHeight="70.0" prefWidth="200.0" text="Min ($10)">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="maxButton3" mnemonicParsing="false" onAction="#handleMaxBetAction" prefHeight="70.0" prefWidth="200.0" text="Max ($500)">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="14.0" />
+                     </font>
+                  </Button>
+               </buttons>
+            </ButtonBar>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

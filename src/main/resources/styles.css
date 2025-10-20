@@ -1,0 +1,609 @@
+#homescreen {
+
+    -fx-background-image: url("/images/Poker%20table.jpg");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+#MapSelectorScreen {
+
+    -fx-background-image: url("/images/MapSelectorBackground.jpg");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+
+#spookyScreen {
+
+    -fx-background-image: url("/images/PokerTable3.gif");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+#rulesScreen {
+
+    -fx-background-image: url("/images/RulesBackground.gif");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+#spookyButtonStand {
+
+    -fx-text-fill: #E8D2F1; /* Light lavender text color for contrast */
+    -fx-background-color: #3D0C6E; /* Dark purple background */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #6D28D9; /* Medium purple border color for contrast */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+
+}
+
+
+#spookyButtonHit {
+
+    -fx-text-fill: #E8D2F1; /* Light lavender text color for contrast */
+    -fx-background-color: #3D0C6E; /* Dark purple background */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #6D28D9; /* Medium purple border color for contrast */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+
+}
+
+#spookyButtonDouble {
+
+    -fx-text-fill: #E8D2F1; /* Light lavender text color for contrast */
+    -fx-background-color: #3D0C6E; /* Dark purple background */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #6D28D9; /* Medium purple border color for contrast */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+
+}
+
+#spookyButtonRun {
+
+    -fx-text-fill: #E8D2F1; /* Light lavender text color for contrast */
+    -fx-background-color: #3D0C6E; /* Dark purple background */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #6D28D9; /* Medium purple border color for contrast */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+}
+
+#spookyButtonExit {
+
+    -fx-text-fill: #E8D2F1; /* Light lavender text color for contrast */
+    -fx-background-color: #3D0C6E; /* Dark purple background */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #6D28D9; /* Medium purple border color for contrast */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+}
+
+#natureButtonStand {
+
+    -fx-text-fill: #F0FFF0; /* Light honeydew text color for contrast */
+    -fx-background-color: #013220; /* Dark green background for a bold nature theme */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #145A32; /* Dark olive green border for subtle contrast */
+    -fx-border-width: 3; /* Slightly thicker border */
+    -fx-border-radius: 15; /* Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 10, 0, 2, 2); /* Stronger shadow for depth */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+}
+
+
+#natureButtonHit {
+
+     -fx-text-fill: #F0FFF0; /* Light honeydew text color for contrast */
+     -fx-background-color: #013220; /* Dark green background for a bold nature theme */
+     -fx-background-radius: 15;
+     -fx-padding: 10;
+     -fx-border-color: #145A32; /* Dark olive green border for subtle contrast */
+     -fx-border-width: 3; /* Slightly thicker border */
+     -fx-border-radius: 15; /* Matching border radius for rounded corners */
+     -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 10, 0, 2, 2); /* Stronger shadow for depth */
+     -fx-cursor: hand; /* Cursor changes to hand on hover */
+ }
+
+
+#natureButtonDouble {
+
+    -fx-text-fill: #F0FFF0; /* Light honeydew text color for contrast */
+    -fx-background-color: #013220; /* Dark green background for a bold nature theme */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #145A32; /* Dark olive green border for subtle contrast */
+    -fx-border-width: 3; /* Slightly thicker border */
+    -fx-border-radius: 15; /* Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 10, 0, 2, 2); /* Stronger shadow for depth */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+}
+
+#natureButtonRun {
+
+    -fx-text-fill: #F0FFF0; /* Light honeydew text color for contrast */
+    -fx-background-color: #013220; /* Dark green background for a bold nature theme */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #145A32; /* Dark olive green border for subtle contrast */
+    -fx-border-width: 3; /* Slightly thicker border */
+    -fx-border-radius: 15; /* Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 10, 0, 2, 2); /* Stronger shadow for depth */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+}
+
+#natureDropper {
+    -fx-background-color: rgba(144, 238, 144, 0.1); /* Light green with 50% transparency */
+}
+
+
+
+#natureButtonExit {
+
+    -fx-text-fill: #F0FFF0; /* Light honeydew text color for contrast */
+    -fx-background-color: #013220; /* Dark green background for a bold nature theme */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #145A32; /* Dark olive green border for subtle contrast */
+    -fx-border-width: 3; /* Slightly thicker border */
+    -fx-border-radius: 15; /* Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 10, 0, 2, 2); /* Stronger shadow for depth */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+}
+
+#natureMoneyLabel {
+    -fx-text-fill: #90EE90; /* Light green text */
+}
+
+#homescreen2 {
+    -fx-background-image: url("/images/Blackjack2.jpg");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+
+
+.betAmount {
+    -fx-effect: dropshadow(one-pass-box, #f5deb3, 5, 0.5, 0, 0);
+}
+
+.bar-map {
+    -fx-background-image: url("/images/playerScreen.jpg");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+
+}
+
+.bar-bet-map {
+    -fx-background-image: url("/images/BettingScreenBackground.jpg");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+.spooky-map {
+    -fx-background-image: url("/images/SpookyPlayerScreen.gif");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-text-fill: white;
+}
+
+.spooky-bet-map {
+    -fx-background-image: url("/images/SpookyBettingScreen.gif");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+
+}
+
+.spooky-map {
+    -fx-background-image: url("/images/SpookyPlayerScreen.gif");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-text-fill: white;
+}
+
+.spooky-bet-map {
+    -fx-background-image: url("/images/SpookyBettingScreen.gif");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+
+}
+
+.nature-map {
+    -fx-background-image: url("/images/NaturePlayerScreen.gif");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-text-fill: white;
+}
+
+.nature-bet-map {
+    -fx-background-image: url("/images/NatureBettingScreen.gif");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+
+}
+
+
+.slider .axis .tick-label {
+    -fx-text-fill: #ff0000; /* Replace with your desired color code */
+}
+
+
+.slider .track {
+    -fx-background-color:#D4AF37;
+}
+
+.slider .thumb {
+    -fx-background-color: white;
+}
+
+
+.button {
+
+    -fx-text-fill: #D4AF37;
+    -fx-background-color: black;
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #D4AF37; /* Gold border color */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+    -fx-cursor: hand; /* Cursor changes to hand on hover */
+
+}
+
+.button:hover {
+    -fx-background-color: #EEE8AA;
+}
+
+#buttonStand:hover {
+
+    -fx-text-fill: #3399FF;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #3399FF; /* Gold border color */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#spookyButtonStand:hover {
+
+    -fx-text-fill: #3399FF;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #3399FF; /* Gold border color */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#natureButtonStand:hover {
+
+    -fx-text-fill: #3399FF;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color: #3399FF; /* Gold border color */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#buttonHit:hover {
+
+    -fx-text-fill:  #FF4C6A;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:  #FF4C6A; /* Gold border color */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#spookyButtonHit:hover {
+
+    -fx-text-fill:  #FF4C6A;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:  #FF4C6A; /* Gold border color */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#natureButtonHit:hover {
+
+    -fx-text-fill:  #FF4C6A;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:  #FF4C6A; /* Gold border color */
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+
+#buttonDouble:hover {
+
+    -fx-text-fill:   #006400;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:   #006400;
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+
+#spookyButtonDouble:hover {
+
+    -fx-text-fill:   #006400;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:   #006400;
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#natureButtonDouble:hover {
+
+    -fx-text-fill:   #006400;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:   #006400;
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#buttonRun:hover {
+
+    -fx-text-fill:   #9b59b6;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:   #9b59b6;
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#spookyButtonRun:hover {
+
+    -fx-text-fill:   #9b59b6;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:   #9b59b6;
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#natureButtonRun:hover {
+
+    -fx-text-fill:   #9b59b6;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:   #9b59b6;
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#spookyDropper {
+    -fx-background-color: rgba(155, 89, 182, 0.1);
+
+}
+
+
+
+#buttonExit:hover {
+
+    -fx-text-fill:   #D4AF37;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:   #D4AF37;
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#spookyButtonExit:hover {
+
+    -fx-text-fill:   #D4AF37;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:   #D4AF37;
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#natureButtonExit:hover {
+
+    -fx-text-fill:   #D4AF37;
+    -fx-background-color: rgba(26, 26, 26, 0.3); /* for half-transparent black */
+    -fx-background-radius: 15;
+    -fx-padding: 10;
+    -fx-border-color:   #D4AF37;
+    -fx-border-width: 2; /* Width of the border */
+    -fx-border-radius: 15; /* Optional: Matching border radius for rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 2, 2); /* Drop shadow effect */
+}
+
+#moneyLabel {
+    -fx-text-fill: #C89B3C;
+}
+
+#spookyMoneyLabel {
+    -fx-text-fill: #fffff0;
+}
+
+#fightMoneyLabel {
+    -fx-text-fill: yellow; /* Light gray color for good contrast */
+}
+
+
+#Playericon:hover {
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.7), 15, 0.5, 0, 0);
+}
+
+.selected {
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.7), 15, 0.5, 0, 0);
+}
+
+.selectedLabels {
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.5), 1, 0.2, 0, 0);
+}
+
+
+
+/* Background and general styles for the TableView */
+.table-view {
+    -fx-base: #1d1d1d;
+    -fx-control-inner-background: #1d1d1d;
+    -fx-background-color: #1d1d1d;
+    -fx-table-cell-border-color: Gold;
+    -fx-table-header-border-color: Gold;
+    -fx-padding: 5;
+    -fx-font-family: "Copperplate Gothic Bold";
+    -fx-font-size: 24pt; /* Match font size */
+}
+
+/* Styling for table headers */
+.table-view .column-header-background {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: transparent;
+    -fx-border-insets: 0 10 1 0;
+}
+
+/* Styling for header labels */
+.table-view .column-header .label {
+    -fx-font-size: 12pt; /* Match font size */
+    -fx-font-family: "Copperplate Gothic Bold"; /* Match font family */
+    -fx-text-fill: white; /* Text color */
+    -fx-alignment: center-left;
+    -fx-opacity: 1;
+}
+
+/* Styling for table cells */
+.table-view .table-cell {
+    -fx-text-fill: #D4AF37; /* Text color for cells */
+    -fx-font-size: 12pt; /* Match font size */
+    -fx-font-family: "Copperplate Gothic Bold"; /* Match font family */
+    -fx-background-color: #1d1d1d; /* Background color for cells */
+    -fx-border-color: transparent; /* Border color for cells */
+}
+
+/* Styling for table rows */
+.table-row-cell {
+    -fx-background-color: #1d1d1d; /* Background color */
+    -fx-border-color: transparent; /* Border color */
+    -fx-text-fill: #D4AF37; /* Text color */
+}
+
+/* Styling for selected row cells */
+.table-view .table-row-cell:filled:selected {
+    -fx-background-color: -fx-focus-color;
+    -fx-text-fill: #D4AF37; /* Text color when selected */
+}
+
+/* Styling for focused row cells */
+.table-view:focused .table-row-cell:filled:focused:selected {
+    -fx-background-color: -fx-focus-color;
+    -fx-text-fill: #D4AF37; /* Text color when focused */
+}
+
+/* General Alert Style */
+.alert {
+    -fx-background-color: #808080; /* Light gray background */
+    -fx-text-fill: #4F4F4F; /* Dark gray text for better readability */
+    -fx-border-width: 2; /* Border width */
+    -fx-border-radius: 15; /* Rounded corners for the border */
+    -fx-padding: 15; /* Padding inside the alert */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0, 2, 2); /* Softer drop shadow effect */
+    -fx-font-family: 'Copperplate Gothic Bold'; /* Copperplate Gothic Bold font */
+    -fx-font-size: 14px; /* Adjust font size for better readability */
+}
+
+/* Dialog Pane Style */
+.dialog-pane {
+    -fx-background-color: #808080; /* Light gray background */
+    -fx-text-fill: #4F4F4F; /* Dark gray text for better readability */
+    -fx-border-width: 2; /* Border width */
+    -fx-border-radius: 15; /* Rounded corners */
+    -fx-padding: 15; /* Padding inside the dialog pane */
+}
+
+/* Header Panel Style */
+.alert .header-panel {
+    -fx-background-color: #808080; /* Slightly darker gray for contrast */
+    -fx-text-fill: #4F4F4F; /* Dark gray text for better readability */
+    -fx-font-family: 'Copperplate Gothic Bold'; /* Copperplate Gothic Bold font */
+    -fx-font-size: 16px; /* Larger font size for the header */
+    -fx-padding: 10; /* Padding inside the header panel */
+}
+
+/* Content Panel Style */
+.alert .content-panel {
+    -fx-background-color: #808080; /* Light gray background */
+    -fx-text-fill: #4F4F4F; /* Dark gray text for better readability */
+    -fx-font-family: 'Copperplate Gothic Bold'; /* Copperplate Gothic Bold font */
+    -fx-font-size: 16px; /* Adjust font size for better readability */
+    -fx-padding: 10; /* Padding inside the content panel */
+}

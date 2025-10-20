@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="homescreen2" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1300.0" stylesheets="@../../styles.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Blackjack.view.GameScreenController">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="1369.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../Images/Blackjack2.jpg" />
+         </image>
+      </ImageView>
+      <Label fx:id="betAmount1" layoutX="577.0" layoutY="386.0" prefHeight="42.0" prefWidth="200.0" text="Your Bet: $0" textFill="#c89b3c">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="18.0" />
+         </font></Label>
+      <VBox layoutX="1063.0" layoutY="163.0" prefHeight="218.0" prefWidth="211.0" spacing="5.0">
+         <children>
+            <Button id="buttonStand" fx:id="standButton" alignment="CENTER" mnemonicParsing="false" onAction="#handleStandAction" prefHeight="70.0" prefWidth="200.0" stylesheets="@../../styles.css" text="Stand">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="28.0" />
+               </font>
+            </Button>
+            <Button id="buttonDouble" fx:id="doubleDownButton" alignment="CENTER" mnemonicParsing="false" onAction="#handleDoubleDownAction" prefHeight="70.0" prefWidth="200.0" stylesheets="@../../styles.css" text="Double">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="28.0" />
+               </font>
+            </Button>
+            <Button id="buttonHit" fx:id="hitButton" alignment="CENTER" mnemonicParsing="false" onAction="#handleHitAction" prefHeight="70.0" prefWidth="200.0" stylesheets="@../../styles.css" text="Hit">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="28.0" />
+               </font>
+            </Button>
+            <Button id="buttonRun" fx:id="runButton" alignment="CENTER" layoutX="10.0" layoutY="158.0" mnemonicParsing="false" onAction="#handleRunAction" prefHeight="70.0" prefWidth="200.0" stylesheets="@../../styles.css" text="Run">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="28.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <Label id="moneyLabel" fx:id="moneyLabel2" layoutX="14.0" layoutY="14.0" text="Player 1 Money:" textFill="WHITE">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="30.0" />
+         </font>
+      </Label>
+      <AnchorPane layoutX="573.0" layoutY="310.0">
+         <children>
+            <ImageView fx:id="chip1" fitHeight="57.0" fitWidth="81.0" layoutX="47.0" pickOnBounds="true" preserveRatio="true" translateY="10.0" visible="false">
+               <image>
+                  <Image url="@../../Images/chips.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="chip2" fitHeight="57.0" fitWidth="81.0" layoutX="67.0" layoutY="24.0" pickOnBounds="true" preserveRatio="true" visible="false">
+               <image>
+                  <Image url="@../../Images/chips.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="chip3" fitHeight="57.0" fitWidth="81.0" layoutX="47.0" layoutY="24.0" pickOnBounds="true" preserveRatio="true" translateY="20.0" visible="false">
+               <image>
+                  <Image url="@../../Images/chips.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="chip4" fitHeight="49.0" fitWidth="115.0" layoutX="44.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true" visible="false">
+               <image>
+                  <Image url="@../../Images/chips.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="chip5" fitHeight="57.0" fitWidth="81.0" layoutY="23.0" pickOnBounds="true" preserveRatio="true" visible="false">
+               <image>
+                  <Image url="@../../Images/chips.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <Pane fx:id="chip10" layoutX="185.0" layoutY="191.0" onDragDetected="#handleDragDetected">
+         <children>
+            <ImageView fitHeight="57.0" fitWidth="81.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/white%20chip.png" />
+               </image>
+            </ImageView>
+            <Text fill="#7d7d7d" layoutX="-19.0" layoutY="29.0" strokeType="OUTSIDE" strokeWidth="0.0" text="10" translateX="-1.0" translateY="-4.0" wrappingWidth="19.974609375" x="50.0">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <Pane fx:id="chip20" layoutX="120.0" layoutY="314.0" onDragDetected="#handleDragDetected">
+         <children>
+            <ImageView fitHeight="57.0" fitWidth="81.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/chips.png" />
+               </image>
+            </ImageView>
+            <Text layoutX="30.0" layoutY="25.0" strokeType="OUTSIDE" strokeWidth="0.0" text="20">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <Pane fx:id="chip30" layoutX="120.0" layoutY="229.0" onDragDetected="#handleDragDetected">
+         <children>
+            <ImageView fitHeight="57.0" fitWidth="81.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/green%20chip.png" />
+               </image>
+            </ImageView>
+            <Text fill="#015102" layoutX="31.0" layoutY="24.6064453125" strokeType="OUTSIDE" strokeWidth="0.0" text="30">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <Pane fx:id="chip40" layoutX="185.0" layoutY="267.0" onDragDetected="#handleDragDetected">
+         <children>
+            <ImageView fitHeight="57.0" fitWidth="81.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/brown%20chip.png" />
+               </image>
+            </ImageView>
+            <Text fill="#7b2f0f" layoutX="30.0" layoutY="26.6064453125" strokeType="OUTSIDE" strokeWidth="0.0" text="40">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <Pane fx:id="chip50" layoutX="261.0" layoutY="236.0" onDragDetected="#handleDragDetected">
+         <children>
+            <ImageView fitHeight="57.0" fitWidth="81.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/purple%20chip.png" />
+               </image>
+            </ImageView>
+            <Text fill="#48005c" layoutX="31.0" layoutY="27.212890625" strokeType="OUTSIDE" strokeWidth="0.0" text="50">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <ImageView fitHeight="92.0" fitWidth="64.0" layoutX="910.0" layoutY="143.0" pickOnBounds="true" preserveRatio="true" rotate="-65.8" visible="false">
+         <image>
+            <Image url="@../../Images/Card%20Back.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="faceDownCard" fitHeight="103.0" fitWidth="81.0" layoutX="906.0" layoutY="137.0" pickOnBounds="true" preserveRatio="true" rotate="-66.0" visible="false">
+         <image>
+            <Image url="@../../Images/Card%20Back.png" />
+         </image>
+      </ImageView>
+      <StackPane layoutX="878.0" layoutY="130.0">
+         <children>
+            <ImageView fx:id="cardImageView1" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView2" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="dealerCardImageView" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="dealerCardImageView1" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="dealerCardImageView2" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView3" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView4" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="dealerCardImageView3" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="dealerCardImageView4" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView5" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView6" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView7" fitHeight="121.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView8" fitHeight="121.0" fitWidth="95.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView9" fitHeight="121.0" fitWidth="95.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView10" fitHeight="121.0" fitWidth="95.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView11" fitHeight="121.0" fitWidth="95.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView12" fitHeight="121.0" fitWidth="95.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView13" fitHeight="121.0" fitWidth="95.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="cardImageView14" fitHeight="121.0" fitWidth="95.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true" />
+         </children>
+      </StackPane>
+      <Pane fx:id="dropper" layoutX="469.0" layoutY="31.0" onDragDropped="#handleDragDropped" onDragOver="#handleDragOver" prefHeight="140.0" prefWidth="373.0" />
+      <Label fx:id="betAmount2" layoutX="330.0" layoutY="354.0" prefHeight="42.0" prefWidth="200.0" text="Your Bet: $0" textFill="#c89b3c">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="betAmount3" layoutX="841.0" layoutY="355.0" prefHeight="42.0" prefWidth="192.0" text="Your Bet: $0" textFill="#c89b3c">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="18.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="player2Icon" fitHeight="49.0" fitWidth="49.0" layoutX="278.0" layoutY="344.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../Images/Playericon1.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player1Icon" fitHeight="49.0" fitWidth="49.0" layoutX="530.0" layoutY="372.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../Images/Playericon1.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player3Icon" fitHeight="49.0" fitWidth="49.0" layoutX="789.0" layoutY="353.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../Images/Playericon1.png" />
+         </image>
+      </ImageView>
+      <Button id="buttonExit" fx:id="exitButton" alignment="CENTER" layoutX="20.0" layoutY="511.0" mnemonicParsing="false" onAction="#handleExit" prefHeight="70.0" prefWidth="200.0" stylesheets="@../../styles.css" text="EXIT">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="28.0" />
+         </font>
+      </Button>
+      <ImageView fx:id="player2Chip1" fitHeight="57.0" fitWidth="81.0" layoutX="383.0" layoutY="267.0" pickOnBounds="true" preserveRatio="true" translateY="10.0" visible="false">
+         <image>
+            <Image url="@../../Images/green%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player2Chip2" fitHeight="57.0" fitWidth="81.0" layoutX="403.0" layoutY="291.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../Images/green%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player2Chip3" fitHeight="57.0" fitWidth="81.0" layoutX="383.0" layoutY="291.0" pickOnBounds="true" preserveRatio="true" translateY="20.0" visible="false">
+         <image>
+            <Image url="@../../Images/green%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player2Chip4" fitHeight="49.0" fitWidth="115.0" layoutX="380.0" layoutY="282.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../Images/green%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player2Chip5" fitHeight="57.0" fitWidth="81.0" layoutX="336.0" layoutY="290.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../Images/green%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player3Chip1" fitHeight="57.0" fitWidth="81.0" layoutX="876.0" layoutY="274.0" pickOnBounds="true" preserveRatio="true" translateY="10.0" visible="false">
+         <image>
+            <Image url="@../../Images/purple%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player3Chip2" fitHeight="57.0" fitWidth="81.0" layoutX="896.0" layoutY="298.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../Images/purple%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player3Chip3" fitHeight="57.0" fitWidth="81.0" layoutX="876.0" layoutY="298.0" pickOnBounds="true" preserveRatio="true" translateY="20.0" visible="false">
+         <image>
+            <Image url="@../../Images/purple%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player3Chip4" fitHeight="49.0" fitWidth="115.0" layoutX="873.0" layoutY="289.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../Images/purple%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player3Chip5" fitHeight="57.0" fitWidth="81.0" layoutX="829.0" layoutY="297.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../Images/purple%20chip.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="bustImage" fitHeight="73.0" fitWidth="148.0" layoutX="576.0" layoutY="200.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../Images/Bust.gif" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player2Arrow" fitHeight="78.0" fitWidth="95.0" layoutX="250.0" layoutY="410.0" pickOnBounds="true" preserveRatio="true" rotate="-90.0" visible="false">
+         <image>
+            <Image url="@../../Images/ArrowDown.gif" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player3Arrow" fitHeight="78.0" fitWidth="95.0" layoutX="776.0" layoutY="419.0" pickOnBounds="true" preserveRatio="true" rotate="-90.0" visible="false">
+         <image>
+            <Image url="@../../Images/ArrowDown.gif" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="player1Arrow" fitHeight="78.0" fitWidth="95.0" layoutX="505.0" layoutY="442.0" pickOnBounds="true" preserveRatio="true" rotate="-90.0" visible="false">
+         <image>
+            <Image url="@../../Images/ArrowDown.gif" />
+         </image>
+      </ImageView>
+      <Label id="moneyLabel" fx:id="moneyLabelPlayer2" layoutX="14.0" layoutY="14.0" text="Player 2 Money:" textFill="WHITE" visible="false">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label id="moneyLabel" fx:id="moneyLabelPlayer3" layoutX="14.0" layoutY="14.0" text="Player 3 Money:" textFill="WHITE" visible="false">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="30.0" />
+         </font>
+      </Label>
+      <Pane fx:id="dropper" layoutX="479.0" layoutY="41.0" onDragDropped="#handleDragDropped" onDragOver="#handleDragOver" prefHeight="140.0" prefWidth="373.0">
+         <children>
+            <ImageView fx:id="standImage" disable="true" fitHeight="150.0" fitWidth="200.0" layoutX="76.0" layoutY="52.0" pickOnBounds="true" preserveRatio="true" visible="false">
+               <image>
+                  <Image url="@../../Images/Stand.gif" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="runImage" disable="true" fitHeight="87.0" fitWidth="164.0" layoutX="105.0" layoutY="53.0" pickOnBounds="true" preserveRatio="true" visible="false">
+               <image>
+                  <Image url="@../../Images/Run.gif" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="doubleImage" disable="true" fitHeight="150.0" fitWidth="200.0" layoutX="78.0" layoutY="48.0" pickOnBounds="true" preserveRatio="true" visible="false">
+               <image>
+                  <Image url="@../../Images/Double.gif" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="hitImage" disable="true" fitHeight="87.0" fitWidth="164.0" layoutX="113.0" layoutY="48.0" pickOnBounds="true" preserveRatio="true" visible="false">
+               <image>
+                  <Image url="@../../Images/Hit.gif" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ButtonBar?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="800.0" style="-fx-background-color: #333333;" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Blackjack.view.MapScreenController">
+   <children>
+      <ImageView fitHeight="400.0" fitWidth="834.0" layoutY="-1.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../Images/MapSelectorBackground.jpg" />
+         </image>
+      </ImageView>
+      <HBox layoutX="90.0" layoutY="56.0" spacing="10.0">
+         <children>
+            <ImageView fx:id="barMap" fitHeight="113.0" fitWidth="200.0" onMouseClicked="#selectMap1" pickOnBounds="true">
+               <image>
+                  <Image url="@../../Images/Blackjack2.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="spookyMap" fitHeight="150.0" fitWidth="200.0" onMouseClicked="#selectMap2" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/PokerTable3.gif" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="natureMap" fitHeight="113.0" fitWidth="200.0" onMouseClicked="#selectMap3" pickOnBounds="true">
+               <image>
+                  <Image url="@../../Images/PokerTable4.gif" />
+               </image>
+            </ImageView>
+         </children>
+      </HBox>
+      <Label layoutX="306.0" layoutY="15.0" text="Map Selector" textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="24.0" />
+         </font>
+      </Label>
+      <ButtonBar layoutX="247.0" layoutY="298.0" prefHeight="38.0" prefWidth="280.0">
+         <buttons>
+            <Button fx:id="returnButton" mnemonicParsing="false" onAction="#handleClose" stylesheets="@../../styles.css" text="Return">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="confirmButton" mnemonicParsing="false" onAction="#handleConfirmSelection" prefHeight="38.0" prefWidth="186.0" stylesheets="@../../styles.css" text="Confirm">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="12.0" />
+               </font>
+            </Button>
+         </buttons>
+      </ButtonBar>
+      <Label fx:id="barMapLabel" layoutX="134.0" layoutY="179.0" text="The tavern" textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="spookyMapLabel" layoutX="315.0" layoutY="178.0" text="Crystal Caverns" textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="natureMapLabel" layoutX="530.0" layoutY="180.0" text="Forest Frontier" textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="barMapLabel1" layoutX="117.0" layoutY="204.0" text="Classic Gamemode" textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="barMapLabel11" layoutX="335.0" layoutY="204.0" text="Spooky Modifier" textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="barMapLabel111" layoutX="531.0" layoutY="203.0" text="Nature's Effect" textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="barMapLabel1111" layoutX="571.0" layoutY="223.0" text="+200 for stand " textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="barMapLabel11111" layoutX="578.0" layoutY="242.0" text="-200 For Hit" textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="barMapLabel112" layoutX="363.0" layoutY="223.0" text="- Below 10 run" textFill="#d4af37">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="14.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

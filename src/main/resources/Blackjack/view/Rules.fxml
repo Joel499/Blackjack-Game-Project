@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="rulesScreen" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="600.0" style="-fx-background-color: #696969;" stylesheets="@../../styles.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Blackjack.view.RulesScreenController">
+   <children>
+      <Label layoutX="250.0" layoutY="14.0" text="Rules" textFill="#c89b3c" underline="true">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="30.0" />
+         </font>
+      </Label>
+      <VBox layoutX="32.86328125" layoutY="58.6064453125" spacing="25.0">
+         <children>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Objective: Beat the dealer by having a hand value closer to 21 than the dealer without going over 21." textAlignment="CENTER" wrappingWidth="534.333436191082">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="14.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Card Values: Number cards: Face value (2-10).Face cards (Jack, Queen, King): 10 points.Aces: 1 or 11 points (whichever is more beneficial)." wrappingWidth="534.3334436416626">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="14.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Initial Deal: Each player and the dealer receive two cards. Players' cards are face up; one of the dealer's cards is face down.Player's Turn: Players can choose to &quot;Hit&quot; (draw a card) or &quot;Stand&quot; (keep their hand). They can hit as many times as they like, but if their total exceeds 21, they &quot;bust&quot; and lose the round." textAlignment="JUSTIFY" wrappingWidth="534.3334436416626">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="14.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Winning: Blackjack: A hand with an Ace and a 10-point card (20 points total) is a &quot;Blackjack&quot; and beats all other hands except another Blackjack.Player Wins: If the player’s total is closer to 21 than the dealer’s total without busting.Dealer Wins: If the dealer’s total is closer to 21 or if the player busts." textAlignment="JUSTIFY" wrappingWidth="534.3334436416626">
+               <font>
+                  <Font name="Copperplate Gothic Bold" size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </VBox>
+      <Button fx:id="returnButton" layoutX="250.0" layoutY="388.0" mnemonicParsing="false" onAction="#handleClose" prefHeight="40.0" prefWidth="100.0" stylesheets="@../../styles.css" text="Return">
+         <font>
+            <Font name="Copperplate Gothic Bold" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
